@@ -43,11 +43,15 @@ python research/via_verify.py
 python research/kinetica_verify.py
 ```
 
-2026-12-27 local Python 3.12.16: 6 test methods, 22,715 bounded cases.
+2026-12-27 local Python 3.12.16: 8 test methods, 89,062 bounded cases.
 See test source for exact domains. Oracles for shared sinks, thermal histories
 and interval comparisons enumerate allocations, contiguous net loads and
 possible risk values respectively. Oracles are separately implemented in the
 same session, not independently authored or assessed.
+- Network capacity: 22,113 network configurations, 66,339 baseline/outage
+  comparisons against exhaustive minimum-cut enumeration, 4,086 configurations
+  pass nominal service but fail a modeled single-sink outage, 1,879 withstand all
+  tested single-sink outages (including vacuous zero-demand cases); 8 invalid inputs rejected.
 - Shared resource: 2,560 cases, 74 naive false accepts.
 - Thermal history: 19,683 cases, 4,366 endpoint misses at a synthetic capacity of 3.
 - Interval: 225 cases, 57 midpoint-only unsupported accepts.
@@ -58,7 +62,9 @@ All assertions passed. Nine targeted non-equivalent seeded regressions were dete
 by the test suite (not comprehensive mutation coverage). Both legacy modules
 were downloaded from the confirmed main head and rerun: 945 VIA and 153
 KINETICA checks passed. The legacy models retain their original limitations. Counts are not empirical failure probabilities. Local
-Ruff installation is unavailable offline; workflow result must be checked.
+Ruff installation is unavailable offline; the first remote run installed Ruff
+0.17.8 and found one import-order issue. Imports corrected without suppression;
+check the new commit CI result, not this static document.
 No full-system performance, penetration testing, physical or human studies.
 
 ## HRL / TRL promotion

@@ -15,7 +15,7 @@ This is a proposed boundary inventory, not a completed FIPS 199 categorization.
 ## Threats and safety cases
 | Threat / failure | Current evidence | Remaining work |
 |---|---|---|
-| Shared capacity counted twice | Exhaustive 2-load oracle comparison | Network flow, rate and topology constraints, physical test |
+| Shared capacity counted twice | Two-load and multi-sink exact cut comparisons | Validated units, time/rate limits, multi-fault dependencies and physical testing |
 | Thermal capacity exceeded mid-event | Independent mathematical oracle for finite lumped histories | Multiphysics, material and sensor calibration |
 | Uncertain risk declared beneficial | Interval enumeration | Calibrated joint uncertainty and subgroup evidence |
 | Evidence tampering or scope replay | SHA-256 pinned receipt and identity/scope checks | Authenticated trust root, signature validation, trusted time, revocation freshness |

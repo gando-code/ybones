@@ -6,8 +6,14 @@ import json
 import unittest
 from dataclasses import replace
 
-from continuum import Context, interval_gate, receipt_gate, review_report
-from continuum import shared_sink, thermal_peak
+from continuum import (
+    Context,
+    interval_gate,
+    receipt_gate,
+    review_report,
+    shared_sink,
+    thermal_peak,
+)
 
 
 class Verification(unittest.TestCase):
