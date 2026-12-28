@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "scope": "offline synthetic research only",
+  "python": "3.12.16",
+  "assurance": "bounded same-session oracle checks; not independent assessment",
+  "verified_cases": {
+    "shared_capacity": 2560,
+    "thermal_histories": 19683,
+    "interval": 225,
+    "receipt": 128,
+    "malformed_boundary": 38,
+    "review": 81,
+    "network_cut_comparisons": 66339,
+    "invalid_network_inputs": 8
+  },
+  "counterexamples": {
+    "shared_naive_false_accepts": 74,
+    "thermal_endpoint_misses": 4366,
+    "midpoint_unsupported_accepts": 57,
+    "nominal_network_pass_but_single_sink_failure": 4086
+  },
+  "legacy_regression": {
+    "via": 945,
+    "kinetica": 153
+  },
+  "seeded_mutations": {
+    "detected": 9,
+    "total": 9
+  },
+  "python_compile": "passed",
+  "local_ruff": "blocked: unavailable offline",
+  "official_authorization": "not_granted_or_verified",
+  "physical_validation": "not_performed",
+  "independent_reproduction": "pending",
+  "hash_algorithm": "sha256",
+  "hashes": {
+    "research/continuum/continuum.py": "840b828a241f18699abcff491aa83e9eaa7ba1f45e2d4126b9e467ec74b5bfcd",
+    "research/continuum/test_continuum.py": "554b7ddf9f9699efa268f2c1265b7ac534fa62aabe800d32b46ed51f9ce1d8a8",
+    "research/continuum/mutation_check.py": "9d6f7c7af6ad229b09ade10c2a3656cccabd5b00aa794a0c3dde1b3eb2972a39",
+    "research/continuum/README.md": "fb4c019831c85c258b627a1372679072b56b599b9182345b5c6226156b2f6556",
+    "research/continuum/AUTHORIZATION.md": "a61e46c7300f20259265a4e46652672733c88b5f284417c5da53f0c48c20803c",
+    ".github/workflows/continuum-research.yml": "84cbdaf56a4e6d7b9b6fa44e22139f07b0612ecf835e3d20141e4fc7768dc7d1",
+    ".gitignore": "a78ffd57801b5284c8b3e34aead0dbfe1b16a2175ea3f8cac77621e9371bbb03",
+    "SECURITY.md": "ffdc65a06b269a782b818e8155216ce83710f1e13f3c4f4bff82200dfc0b426f",
+    "research/continuum/capacity_network.py": "9c53e8454f7e23798b7a1072e4561d5bd6d5d94015590c163f3a8ba028d0c100",
+    "research/continuum/test_capacity_network.py": "04645fcc883704f146b31ab071cb5540b671a0d635245c7de5ac1ce245871b5f",
+    "research/continuum/CAPABILITIES.md": "d1a8fe0a884cdab02cfafb8a190fcc73a8e88c6de974f9043ecc3f5483e2d811"
+  },
+  "network_configurations": 22113,
+  "remote_prior_run": {
+    "run_id": 52215720394,
+    "commit": "52e06460151a1a226aca4ccbe89054bec0f26b41",
+    "exact_tests": "passed",
+    "ruff_version": "0.17.8",
+    "lint": "failed: I001 import ordering; corrected in successor commit"
+  }
+}
